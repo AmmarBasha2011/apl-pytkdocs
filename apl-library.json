@@ -1,20 +1,20 @@
 {
-  "name": "pytkdocs",
-  "package": "pytkdocs",
-  "version": "1.0.0",
-  "title": "مكتبة pytkdocs — مكتبة pytkdocs للغة APL للغة APL",
-  "description": "مكتبة pytkdocs للغة APL. كلمات عربية للغة APL تلف حزمة pytkdocs.",
-  "entry": "pytkdocs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytkdocs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytkdocs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytkdocs"
+ "name": "pytkdocs",
+ "package": "pytkdocs",
+ "version": "1.0.0",
+ "title": "مكتبة pytkdocs للغة APL",
+ "description": "مكتبة pytkdocs للغة APL. كلمات عربية للغة APL تلف حزمة pytkdocs.",
+ "entry": "pytkdocs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytkdocs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytkdocs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytkdocs"
 }
