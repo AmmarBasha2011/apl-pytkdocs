@@ -3,7 +3,7 @@
  "package": "pytkdocs",
  "version": "1.0.0",
  "title": "مكتبة pytkdocs للغة APL",
- "description": "مكتبة pytkdocs للغة APL. كلمات عربية للغة APL تلف حزمة pytkdocs.",
+ "description": "تحميل توثيق كائنات بايثون بأسماء عربية: المحمّل والمحلّلات.",
  "entry": "pytkdocs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
